@@ -10,7 +10,7 @@ instead of public issues or pull requests.
 
 ## Development
 
-Requirements: macOS 15.0+ and Xcode with macOS SDK support for `project.xcproj`.
+Requirements: macOS 15.0+ and Xcode 16+.
 
 Before opening a pull request, run:
 

@@ -1,0 +1,411 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		4D00000130CAE5D300000001 /* CopyAsImageAction.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 4DBE135830CAE5D300C891A4 /* CopyAsImageAction.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4D00000230CAE5D300000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4D00009930CAE5D300000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4DBE135730CAE5D300C891A4;
+			remoteInfo = CopyAsImageAction;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		4D00000330CAE5D300000001 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				4D00000130CAE5D300000001 /* CopyAsImageAction.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		4D00001030CAE5D300000001 /* App.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = App.entitlements; sourceTree = "<group>"; };
+		4D00001130CAE5D300000001 /* QuickAction-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "QuickAction-Info.plist"; sourceTree = "<group>"; };
+		4D00001230CAE5D300000001 /* QuickAction.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = QuickAction.entitlements; sourceTree = "<group>"; };
+		4DBC964030CAE5D300CC4F35 /* SnapClip.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SnapClip.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4DBE135830CAE5D300C891A4 /* CopyAsImageAction.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = CopyAsImageAction.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		4DC3BC0730CAE5D500217BAA /* SnapClipTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SnapClipTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		4D00002030CAE5D300000001 /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		4D00002130CAE5D300000001 /* App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = App;
+			sourceTree = "<group>";
+		};
+		4D00002230CAE5D300000001 /* QuickAction */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = QuickAction;
+			sourceTree = "<group>";
+		};
+		4D00002330CAE5D300000001 /* SnapClipTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SnapClipTests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4D00003030CAE5D300000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4D00003130CAE5D300000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4D00003230CAE5D300000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4D00004030CAE5D300000001 = {
+			isa = PBXGroup;
+			children = (
+				4D00004130CAE5D300000001 /* Sources */,
+				4D00004230CAE5D300000001 /* Tests */,
+				4D00004330CAE5D300000001 /* Config */,
+				4D00004430CAE5D300000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4D00004130CAE5D300000001 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				4D00002030CAE5D300000001 /* Shared */,
+				4D00002130CAE5D300000001 /* App */,
+				4D00002230CAE5D300000001 /* QuickAction */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		4D00004230CAE5D300000001 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				4D00002330CAE5D300000001 /* SnapClipTests */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		4D00004330CAE5D300000001 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				4D00001030CAE5D300000001 /* App.entitlements */,
+				4D00001130CAE5D300000001 /* QuickAction-Info.plist */,
+				4D00001230CAE5D300000001 /* QuickAction.entitlements */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		4D00004430CAE5D300000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4DBC964030CAE5D300CC4F35 /* SnapClip.app */,
+				4DBE135830CAE5D300C891A4 /* CopyAsImageAction.appex */,
+				4DC3BC0730CAE5D500217BAA /* SnapClipTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4DBC963F30CAE5D300CC4F35 /* SnapClip */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4D00006030CAE5D300000001 /* Build configuration list for PBXNativeTarget "SnapClip" */;
+			buildPhases = (
+				4D00005030CAE5D300000001 /* Sources */,
+				4D00003030CAE5D300000001 /* Frameworks */,
+				4D00000330CAE5D300000001 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4D00007030CAE5D300000001 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				4D00002030CAE5D300000001 /* Shared */,
+				4D00002130CAE5D300000001 /* App */,
+			);
+			name = SnapClip;
+			productName = SnapClip;
+			productReference = 4DBC964030CAE5D300CC4F35 /* SnapClip.app */;
+			productType = "com.apple.product-type.application";
+		};
+		4DBE135730CAE5D300C891A4 /* CopyAsImageAction */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4D00006130CAE5D300000001 /* Build configuration list for PBXNativeTarget "CopyAsImageAction" */;
+			buildPhases = (
+				4D00005130CAE5D300000001 /* Sources */,
+				4D00003130CAE5D300000001 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				4D00002030CAE5D300000001 /* Shared */,
+				4D00002230CAE5D300000001 /* QuickAction */,
+			);
+			name = CopyAsImageAction;
+			productName = CopyAsImageAction;
+			productReference = 4DBE135830CAE5D300C891A4 /* CopyAsImageAction.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		4DC3BC0630CAE5D500217BAA /* SnapClipTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4D00006230CAE5D300000001 /* Build configuration list for PBXNativeTarget "SnapClipTests" */;
+			buildPhases = (
+				4D00005230CAE5D300000001 /* Sources */,
+				4D00003230CAE5D300000001 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				4D00002030CAE5D300000001 /* Shared */,
+				4D00002330CAE5D300000001 /* SnapClipTests */,
+			);
+			name = SnapClipTests;
+			productName = SnapClipTests;
+			productReference = 4DC3BC0730CAE5D500217BAA /* SnapClipTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4D00009930CAE5D300000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 4D00006330CAE5D300000001 /* Build configuration list for PBXProject "SnapClip" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 4D00004030CAE5D300000001;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 4D00004430CAE5D300000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4DBC963F30CAE5D300CC4F35 /* SnapClip */,
+				4DBE135730CAE5D300C891A4 /* CopyAsImageAction */,
+				4DC3BC0630CAE5D500217BAA /* SnapClipTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4D00005030CAE5D300000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4D00005130CAE5D300000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4D00005230CAE5D300000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4D00007030CAE5D300000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4DBE135730CAE5D300C891A4 /* CopyAsImageAction */;
+			targetProxy = 4D00000230CAE5D300000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		4D00008030CAE5D300000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CODE_SIGN_IDENTITY = "-";
+				COPY_PHASE_STRIP = NO;
+				ENABLE_TESTABILITY = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		4D00008130CAE5D300000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CODE_SIGN_IDENTITY = "-";
+				COPY_PHASE_STRIP = NO;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		4D00008230CAE5D300000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/App.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = SnapClip;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = cloud.fdkevin.snapclip;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		4D00008330CAE5D300000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/App.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = SnapClip;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = cloud.fdkevin.snapclip;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		4D00008430CAE5D300000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/QuickAction.entitlements;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/QuickAction-Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = "cloud.fdkevin.snapclip.copy-image";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		4D00008530CAE5D300000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/QuickAction.entitlements;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/QuickAction-Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = "cloud.fdkevin.snapclip.copy-image";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		4D00008630CAE5D300000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = cloud.fdkevin.snapclip.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		4D00008730CAE5D300000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = cloud.fdkevin.snapclip.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4D00006030CAE5D300000001 /* Build configuration list for PBXNativeTarget "SnapClip" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4D00008230CAE5D300000001 /* Debug */,
+				4D00008330CAE5D300000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4D00006130CAE5D300000001 /* Build configuration list for PBXNativeTarget "CopyAsImageAction" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4D00008430CAE5D300000001 /* Debug */,
+				4D00008530CAE5D300000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4D00006230CAE5D300000001 /* Build configuration list for PBXNativeTarget "SnapClipTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4D00008630CAE5D300000001 /* Debug */,
+				4D00008730CAE5D300000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4D00006330CAE5D300000001 /* Build configuration list for PBXProject "SnapClip" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4D00008030CAE5D300000001 /* Debug */,
+				4D00008130CAE5D300000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4D00009930CAE5D300000001 /* Project object */;
+}
