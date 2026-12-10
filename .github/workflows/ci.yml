@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: check
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Print Xcode version
+        run: xcodebuild -version
+
+      - name: Run unit tests
+        run: >-
+          xcodebuild test
+          -project SnapClip.xcodeproj
+          -scheme SnapClip
+          -destination "platform=macOS,arch=$(uname -m)"
+
+      - name: Build Release app
+        run: >-
+          xcodebuild build
+          -project SnapClip.xcodeproj
+          -scheme SnapClip
+          -configuration Release
+          -destination "platform=macOS,arch=$(uname -m)"

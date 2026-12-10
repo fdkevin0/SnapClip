@@ -1,0 +1,12 @@
+# Xcode / Swift / LLVM
+DerivedData/
+.build/
+*.xcuserdata
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+*.profraw
+*.profdata
+
+# macOS
+.DS_Store

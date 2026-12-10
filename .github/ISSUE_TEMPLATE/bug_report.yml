@@ -1,0 +1,38 @@
+name: Bug report
+description: Report unexpected behavior or a crash in SnapClip
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Never paste credentials, signing identities, private RAW photos containing personal EXIF metadata, or sensitive local paths.
+        Report security vulnerabilities privately via the [Security tab](https://github.com/fdkevin0/SnapClip/security/advisories/new).
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: macOS version, Apple Silicon / Intel, and SnapClip commit or release version.
+      placeholder: "macOS 15.x, Apple M1 Pro, main"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction steps
+      description: File format (e.g. RW2, ARW, CR3, JPEG), active Resolution/RAW Files settings, and exact steps.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected vs actual behavior
+      description: What you expected to happen and what actually happened.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Sanitized logs
+      description: Optional output from `log show --last 5m --predicate 'subsystem == "cloud.fdkevin.snapclip"'` with private paths scrubbed.
+    validations:
+      required: false

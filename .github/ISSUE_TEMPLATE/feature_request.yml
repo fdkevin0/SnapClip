@@ -1,0 +1,18 @@
+name: Feature request
+description: Propose an improvement or new capability for SnapClip
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe the workflow gap or friction you encountered.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Suggested solution and alternatives
+      description: Outline how it should work and any alternatives you considered.
+    validations:
+      required: true
